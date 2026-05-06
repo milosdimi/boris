@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Boris Ognjanovic – Teniski Trener Kruševac | Tennis Coach Serbia</title>
+  <meta name="description" content="Boris Ognjanovic – licencirani teniski trener iz Kruševca. Individualni i grupni treninzi, intenzivni kampovi za juniore i odrasle. Boris Ognjanovic – licensed tennis coach from Kruševac, Serbia." />
+  <meta name="keywords" content="teniski trener, tennis coach, Kruševac, tenis trener Srbija, tennis lessons Serbia, Boris Ognjanovic" />
+  <link rel="canonical" href="https://boristenis.rs/" />
+  <meta property="og:title" content="Boris Ognjanovic – Teniski Trener Kruševac | Tennis Coach Serbia" />
+  <meta property="og:description" content="Profesionalni teniski trener iz Kruševca – individualni treninzi, grupe, kampovi." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://boristenis.rs/" />
+  <meta property="og:image" content="img/boris-photo.jpg" />
+  <meta property="og:locale" content="sr_RS" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <!-- Favicons -->
+  <link rel="icon" type="image/png" href="/img/favicon/favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="/img/favicon/favicon.svg" />
+  <link rel="shortcut icon" href="/img/favicon/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/img/favicon/apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Boris" />
+  <link rel="manifest" href="/img/favicon/site.webmanifest" />
+  <!-- Bootstrap 5.3 -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Open+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <!-- GLightbox -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" />
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Custom Cursor (desktop only) -->
+  <div id="custom-cursor" aria-hidden="true">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="28" height="28">
+      <circle cx="50" cy="50" r="48" fill="#c8e63c" stroke="#4CAF50" stroke-width="3"/>
+      <path d="M50 2 Q70 25 50 50 Q30 75 50 98" fill="none" stroke="white" stroke-width="4" opacity="0.6"/>
+      <path d="M2 50 Q25 30 50 50 Q75 70 98 50" fill="none" stroke="white" stroke-width="4" opacity="0.6"/>
+    </svg>
+  </div>
+
+  <!-- Falling Tennis Ball (page load animation) -->
+  <div id="falling-ball" aria-hidden="true">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="44" height="44">
+      <circle cx="50" cy="50" r="48" fill="#c8e63c" stroke="#4CAF50" stroke-width="3"/>
+      <path d="M50 2 Q70 25 50 50 Q30 75 50 98" fill="none" stroke="white" stroke-width="4" opacity="0.6"/>
+      <path d="M2 50 Q25 30 50 50 Q75 70 98 50" fill="none" stroke="white" stroke-width="4" opacity="0.6"/>
+    </svg>
+  </div>
+
+  <!-- ====================================================
+       NAVBAR
+  ==================================================== -->
+  <nav id="mainNav" class="navbar navbar-expand-lg fixed-top">
+    <div class="container-fluid px-4">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#home">
+        <div class="logo-circle">
+          <img src="img/logo.jpg" alt="Boris Ognjanovic" class="logo-img" />
+        </div>
+        <span class="logo-text d-none d-sm-inline">Boris Ognjanovic</span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarContent">
+        <ul class="navbar-nav mx-auto gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="#home"     data-sr="Početna"  data-en="Home">Početna</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about"    data-sr="O meni"   data-en="About">O meni</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services" data-sr="Usluge"   data-en="Services">Usluge</a></li>
+          <li class="nav-item"><a class="nav-link" href="#gallery"  data-sr="Galerija" data-en="Gallery">Galerija</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact"  data-sr="Kontakt"  data-en="Contact">Kontakt</a></li>
+        </ul>
+        <div class="d-flex align-items-center gap-2 mt-3 mt-lg-0">
+          <button id="langBtn" class="btn btn-lang" aria-label="Switch language">
+            <span id="langLabel">EN</span>
+          </button>
+          <a href="https://wa.me/38165272878" target="_blank" rel="noopener" class="btn btn-whatsapp">
+            <i class="fab fa-whatsapp me-1"></i>
+            <span class="d-none d-xl-inline">+381 65 272 8788</span>
+            <span class="d-inline d-xl-none">WhatsApp</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ====================================================
+       HERO
+  ==================================================== -->
+  <section id="home" class="hero-section">
+    <!-- REPLACE: add tennis video file here (video/tennis-hero.mp4) -->
+    <video class="hero-video" autoplay muted loop playsinline poster="img/boris-photo.jpg">
+      <source src="video/tennis-hero.mp4" type="video/mp4" />
+    </video>
+    <div class="hero-gradient-bg"></div>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content container text-center">
+      <p class="hero-pretitle" data-sr="Teniski Trener &bull; Kruševac, Srbija" data-en="Tennis Coach &bull; Kruševac, Serbia">
+        Teniski Trener &bull; Kruševac, Srbija
+      </p>
+      <h1 class="hero-headline">
+        <span id="typewriter-text"></span><span class="typewriter-cursor" aria-hidden="true">|</span>
+      </h1>
+      <p class="hero-subheadline" data-sr="Profesionalni teniski trener – Kruševac" data-en="Professional Tennis Coach – Kruševac, Serbia">
+        Profesionalni teniski trener – Kruševac
+      </p>
+      <div class="hero-buttons">
+        <a href="https://wa.me/38165272878" target="_blank" rel="noopener" class="btn btn-primary-custom me-2 me-md-3">
+          <i class="fab fa-whatsapp me-2"></i>
+          <span data-sr="Zakaži trening" data-en="Book a Session">Zakaži trening</span>
+        </a>
+        <a href="#about" class="btn btn-outline-custom">
+          <span data-sr="Saznaj više" data-en="Learn More">Saznaj više</span>
+          <i class="fas fa-arrow-down ms-2"></i>
+        </a>
+      </div>
+    </div>
+
+    <!-- Corner bouncing ball -->
+    <div class="hero-bounce-ball" aria-hidden="true">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="52" height="52">
+        <circle cx="50" cy="50" r="48" fill="#c8e63c" stroke="#4CAF50" stroke-width="3"/>
+        <path d="M50 2 Q70 25 50 50 Q30 75 50 98" fill="none" stroke="white" stroke-width="5" opacity="0.7"/>
+        <path d="M2 50 Q25 30 50 50 Q75 70 98 50" fill="none" stroke="white" stroke-width="5" opacity="0.7"/>
+      </svg>
+    </div>
+
+    <div class="scroll-indicator" aria-hidden="true">
+      <div class="scroll-dot"></div>
+    </div>
+  </section>
+
+  <!-- ====================================================
+       STATS
+  ==================================================== -->
+  <section id="stats" class="stats-section">
+    <div class="container">
+      <div class="row g-4 text-center">
+
+        <div class="col-6 col-lg-3 stat-item reveal">
+          <div class="stat-icon"><i class="fas fa-trophy"></i></div>
+          <div class="stat-number"><span class="counter" data-target="10">0</span>+</div>
+          <div class="stat-label" data-sr="Godina iskustva" data-en="Years Experience">Godina iskustva</div>
+        </div>
+
+        <div class="col-6 col-lg-3 stat-item reveal">
+          <div class="stat-icon"><i class="fas fa-users"></i></div>
+          <div class="stat-number"><span class="counter" data-target="500">0</span>+</div>
+          <div class="stat-label" data-sr="Učenika" data-en="Students Trained">Učenika</div>
+        </div>
+
+        <div class="col-6 col-lg-3 stat-item reveal">
+          <div class="stat-icon"><i class="fas fa-layer-group"></i></div>
+          <div class="stat-number"><span class="counter" data-target="3">0</span></div>
+          <div class="stat-label" data-sr="Uzrasne grupe" data-en="Age Groups">Uzrasne grupe</div>
+        </div>
+
+        <div class="col-6 col-lg-3 stat-item reveal">
+          <div class="stat-icon"><i class="fas fa-heart"></i></div>
+          <div class="stat-number"><span class="counter" data-target="100">0</span>%</div>
+          <div class="stat-label" data-sr="Posvećenost" data-en="Dedication">Posvećenost</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================
+       ABOUT
+  ==================================================== -->
+  <section id="about" class="about-section">
+    <div class="parallax-bg"></div>
+    <div class="container position-relative">
+      <div class="row align-items-center g-5">
+
+        <div class="col-lg-5 reveal">
+          <div class="about-image-wrap">
+            <img src="img/boris-photo.jpg" alt="Boris Ognjanovic – Teniski Trener" class="about-photo" loading="lazy" />
+            <div class="about-image-badge">
+              <i class="fas fa-certificate"></i>
+              <span data-sr="Licencirani trener" data-en="Licensed Coach">Licencirani trener</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-7 reveal delay-1">
+          <span class="section-tag" data-sr="O meni" data-en="About Me">O meni</span>
+          <h2 class="section-title" data-sr="Strast prema tenisu, posvećenost vašem razvoju" data-en="A Passion for Tennis, Dedicated to Your Growth">
+            Strast prema tenisu, posvećenost vašem razvoju
+          </h2>
+          <p class="about-bio" data-sr="Boris Ognjanovic je licencirani teniski trener sa više od 10 godina iskustva u radu sa igračima svih uzrasta i nivoa. Rodom iz Kruševca, Boris je svoju ljubav prema tenisu pretvorio u profesionalnu karijeru, pomažući stotinama učenika da dostignu svoj puni potencijal na terenu." data-en="Boris Ognjanovic is a licensed tennis coach with over 10 years of experience working with players of all ages and skill levels. A native of Kruševac, Boris has turned his passion for tennis into a professional career, helping hundreds of students reach their full potential on the court.">
+            Boris Ognjanovic je licencirani teniski trener sa više od 10 godina iskustva u radu sa igračima svih uzrasta i nivoa. Rodom iz Kruševca, Boris je svoju ljubav prema tenisu pretvorio u profesionalnu karijeru, pomažući stotinama učenika da dostignu svoj puni potencijal na terenu.
+          </p>
+          <p class="about-bio" data-sr="Njegov pristup kombinuje savremene trenerske metode sa individualnom pažnjom prema svakom igraču, osiguravajući brz napredak i trajno unapređenje igre." data-en="His coaching philosophy combines modern training methods with individual attention to each player, ensuring rapid progress and lasting improvement in their game.">
+            Njegov pristup kombinuje savremene trenerske metode sa individualnom pažnjom prema svakom igraču, osiguravajući brz napredak i trajno unapređenje igre.
+          </p>
+          <ul class="achievements-list">
+            <li><i class="fas fa-check-circle"></i><span data-sr="ITF licencirani teniski trener" data-en="ITF Licensed Tennis Coach">ITF licencirani teniski trener</span></li>
+            <li><i class="fas fa-check-circle"></i><span data-sr="Teniski savez Srbije – sertifikat trenera" data-en="Tennis Association of Serbia – Coaching Certificate">Teniski savez Srbije – sertifikat trenera</span></li>
+            <li><i class="fas fa-check-circle"></i><span data-sr="Specijalizacija za rad sa juniorima" data-en="Specialization in Junior Player Development">Specijalizacija za rad sa juniorima</span></li>
+            <li><i class="fas fa-check-circle"></i><span data-sr="Iskustvo sa takmičarima rangiranim na nivou Srbije" data-en="Experience with nationally ranked competitive players">Iskustvo sa takmičarima rangiranim na nivou Srbije</span></li>
+            <li><i class="fas fa-check-circle"></i><span data-sr="Redovna stručna usavršavanja i seminari" data-en="Regular professional development workshops and seminars">Redovna stručna usavršavanja i seminari</span></li>
+          </ul>
+          <a href="https://wa.me/38165272878" target="_blank" rel="noopener" class="btn btn-primary-custom mt-4">
+            <i class="fab fa-whatsapp me-2"></i>
+            <span data-sr="Kontaktiraj me" data-en="Get in Touch">Kontaktiraj me</span>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================
+       SERVICES
+  ==================================================== -->
+  <section id="services" class="services-section">
+    <div class="container">
+      <div class="text-center mb-5 reveal">
+        <span class="section-tag" data-sr="Usluge" data-en="Services">Usluge</span>
+        <h2 class="section-title" data-sr="Šta nudim" data-en="What I Offer">Šta nudim</h2>
+        <p class="section-subtitle" data-sr="Prilagođeni programi za sve uzraste i nivoe igranja" data-en="Tailored programs for all ages and playing levels">
+          Prilagođeni programi za sve uzraste i nivoe igranja
+        </p>
+      </div>
+      <div class="row g-4">
+
+        <div class="col-md-4 reveal">
+          <div class="service-card h-100">
+            <div class="service-badge" data-sr="Cena na upit" data-en="Price on Request">Cena na upit</div>
+            <div class="service-icon"><i class="fas fa-user-check"></i></div>
+            <h3 class="service-title" data-sr="Individualni trening" data-en="Individual Training">Individualni trening</h3>
+            <p class="service-desc" data-sr="Jedan na jedan sesije prilagođene vašem nivou, ciljevima i tempu razvoja. Fokus na tehnici, taktici i mentalnoj snazi." data-en="One-on-one sessions tailored to your skill level, goals, and development pace. Focus on technique, tactics, and mental strength.">
+              Jedan na jedan sesije prilagođene vašem nivou, ciljevima i tempu razvoja.
+            </p>
+            <ul class="service-features">
+              <li><i class="fas fa-check"></i><span data-sr="Personalizovani plan treninga" data-en="Personalized training plan">Personalizovani plan treninga</span></li>
+              <li><i class="fas fa-check"></i><span data-sr="Video analiza igre" data-en="Video game analysis">Video analiza igre</span></li>
+              <li><i class="fas fa-check"></i><span data-sr="Fleksibilni termini" data-en="Flexible scheduling">Fleksibilni termini</span></li>
+            </ul>
+            <a href="https://wa.me/38165272878" target="_blank" rel="noopener" class="btn btn-service mt-auto">
+              <i class="fab fa-whatsapp me-2"></i><span data-sr="Zakaži" data-en="Book Now">Zakaži</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="col-md-4 reveal delay-1">
+          <div class="service-card service-card--featured h-100">
+            <div class="service-badge service-badge--featured" data-sr="Najpopularnije" data-en="Most Popular">Najpopularnije</div>
+            <div class="service-icon"><i class="fas fa-users"></i></div>
+            <h3 class="service-title" data-sr="Grupni trening" data-en="Group Training">Grupni trening</h3>
+            <p class="service-desc" data-sr="Male grupe (max 6 igrača), svi nivoi. Uči kroz igru sa vršnjacima i razvijaj takmičarski duh." data-en="Small groups (max 6 players), all skill levels. Learn through match play with peers and develop competitive spirit.">
+              Male grupe (max 6 igrača), svi nivoi. Uči kroz igru sa vršnjacima.
+            </p>
+            <ul class="service-features">
+              <li><i class="fas fa-check"></i><span data-sr="Maks. 6 igrača" data-en="Max 6 players">Maks. 6 igrača</span></li>
+              <li><i class="fas fa-check"></i><span data-sr="Sve uzrasne grupe" data-en="All age groups">Sve uzrasne grupe</span></li>
+              <li><i class="fas fa-check"></i><span data-sr="Redovni termini" data-en="Regular sessions">Redovni termini</span></li>
+            </ul>
+            <a href="https://wa.me/38165272878" target="_blank" rel="noopener" class="btn btn-service mt-auto">
+              <i class="fab fa-whatsapp me-2"></i><span data-sr="Zakaži" data-en="Book Now">Zakaži</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="col-md-4 reveal delay-2">
+          <div class="service-card h-100">
+            <div class="service-badge" data-sr="Cena na upit" data-en="Price on Request">Cena na upit</div>
+            <div class="service-icon"><i class="fas fa-campground"></i></div>
+            <h3 class="service-title" data-sr="Intenzivni kamp" data-en="Intensive Camps">Intenzivni kamp</h3>
+            <p class="service-desc" data-sr="Nedeljni intenzivni programi za juniore i odrasle. Višestruki treninzi dnevno i takmičarska priprema." data-en="Week-long intensive programs for juniors and adults. Multiple daily sessions and competitive preparation.">
+              Nedeljni intenzivni programi za juniore i odrasle.
+            </p>
+            <ul class="service-features">
+              <li><i class="fas fa-check"></i><span data-sr="Juniori i odrasli" data-en="Juniors and adults">Juniori i odrasli</span></li>
+              <li><i class="fas fa-check"></i><span data-sr="Višestruki treninzi dnevno" data-en="Multiple sessions daily">Višestruki treninzi dnevno</span></li>
+              <li><i class="fas fa-check"></i><span data-sr="Sportska psihologija" data-en="Sports psychology">Sportska psihologija</span></li>
+            </ul>
+            <a href="https://wa.me/38165272878" target="_blank" rel="noopener" class="btn btn-service mt-auto">
+              <i class="fab fa-whatsapp me-2"></i><span data-sr="Zakaži" data-en="Book Now">Zakaži</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================
+       GALLERY
+  ==================================================== -->
+  <section id="gallery" class="gallery-section">
+    <div class="container">
+      <div class="text-center mb-5 reveal">
+        <span class="section-tag" data-sr="Galerija" data-en="Gallery">Galerija</span>
+        <h2 class="section-title" data-sr="Na terenu" data-en="On the Court">Na terenu</h2>
+        <p class="section-subtitle" data-sr="Momenti sa treninga i takmičenja" data-en="Moments from training sessions and competitions">
+          Momenti sa treninga i takmičenja
+        </p>
+      </div>
+      <div class="gallery-grid reveal">
+
+        <div class="gallery-item gallery-item--tall">
+          <a href="https://picsum.photos/800/1000?random=1" class="glightbox" data-gallery="tennis" data-title="Teniski trening">
+            <img src="https://picsum.photos/600/750?random=1" alt="Individualna teniski sesija" loading="lazy" />
+            <div class="gallery-overlay"><i class="fas fa-expand-alt"></i></div>
+          </a>
+        </div>
+
+        <div class="gallery-item">
+          <a href="https://picsum.photos/800/600?random=2" class="glightbox" data-gallery="tennis" data-title="Grupni trening">
+            <img src="https://picsum.photos/600/400?random=2" alt="Grupni teniski trening" loading="lazy" />
+            <div class="gallery-overlay"><i class="fas fa-expand-alt"></i></div>
+          </a>
+        </div>
+
+        <div class="gallery-item">
+          <a href="https://picsum.photos/800/600?random=3" class="glightbox" data-gallery="tennis" data-title="Juniorski kamp">
+            <img src="https://picsum.photos/600/400?random=3" alt="Juniorski teniski kamp" loading="lazy" />
+            <div class="gallery-overlay"><i class="fas fa-expand-alt"></i></div>
+          </a>
+        </div>
+
+        <div class="gallery-item gallery-item--wide">
+          <a href="https://picsum.photos/1200/600?random=4" class="glightbox" data-gallery="tennis" data-title="Teniski teren Kruševac">
+            <img src="https://picsum.photos/900/400?random=4" alt="Teniski teren Kruševac" loading="lazy" />
+            <div class="gallery-overlay"><i class="fas fa-expand-alt"></i></div>
+          </a>
+        </div>
+
+        <div class="gallery-item">
+          <a href="https://picsum.photos/800/600?random=5" class="glightbox" data-gallery="tennis" data-title="Tehnika forhenda">
+            <img src="https://picsum.photos/600/400?random=5" alt="Vežbanje forhend tehnike" loading="lazy" />
+            <div class="gallery-overlay"><i class="fas fa-expand-alt"></i></div>
+          </a>
+        </div>
+
+        <div class="gallery-item gallery-item--tall">
+          <a href="https://picsum.photos/800/1000?random=6" class="glightbox" data-gallery="tennis" data-title="Priprema za turnir">
+            <img src="https://picsum.photos/600/750?random=6" alt="Priprema za turnir" loading="lazy" />
+            <div class="gallery-overlay"><i class="fas fa-expand-alt"></i></div>
+          </a>
+        </div>
+
+        <div class="gallery-item">
+          <a href="https://picsum.photos/800/600?random=7" class="glightbox" data-gallery="tennis" data-title="Trening servisa">
+            <img src="https://picsum.photos/600/400?random=7" alt="Trening servisa" loading="lazy" />
+            <div class="gallery-overlay"><i class="fas fa-expand-alt"></i></div>
+          </a>
+        </div>
+
+        <div class="gallery-item">
+          <a href="https://picsum.photos/800/600?random=8" class="glightbox" data-gallery="tennis" data-title="Meč igra">
+            <img src="https://picsum.photos/600/400?random=8" alt="Meč igra na terenu" loading="lazy" />
+            <div class="gallery-overlay"><i class="fas fa-expand-alt"></i></div>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================
+       CONTACT
+  ==================================================== -->
+  <section id="contact" class="contact-section">
+    <div class="container">
+      <div class="text-center mb-5 reveal">
+        <span class="section-tag" data-sr="Kontakt" data-en="Contact">Kontakt</span>
+        <h2 class="section-title" data-sr="Hajde da počnemo" data-en="Let's Get Started">Hajde da počnemo</h2>
+        <p class="section-subtitle" data-sr="Kontaktirajte me za više informacija ili zakazivanje prvog treninga" data-en="Reach out for more information or to schedule your first session">
+          Kontaktirajte me za više informacija ili zakazivanje prvog treninga
+        </p>
+      </div>
+      <!-- Row 1: contact info + form -->
+      <div class="row g-5">
+
+        <!-- Contact Info -->
+        <div class="col-lg-4 reveal">
+          <div class="contact-info-wrap">
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-phone"></i></div>
+              <div>
+                <div class="contact-label" data-sr="Telefon" data-en="Phone">Telefon</div>
+                <a href="tel:+38165272878" class="contact-value">+381 65 272 8788</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <div class="contact-label">Email</div>
+                <!-- REPLACE: add real email when domain is ready -->
+                <span class="contact-value" data-sr="Uskoro dostupno" data-en="Coming soon">Uskoro dostupno</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-location-dot"></i></div>
+              <div>
+                <div class="contact-label" data-sr="Lokacija" data-en="Location">Lokacija</div>
+                <span class="contact-value">Kruševac, Srbija</span>
+              </div>
+            </div>
+            <a href="https://wa.me/38165272878" target="_blank" rel="noopener" class="btn btn-whatsapp-large mt-4 w-100">
+              <i class="fab fa-whatsapp me-2"></i>
+              <span data-sr="Pišite mi na WhatsApp" data-en="Message me on WhatsApp">Pišite mi na WhatsApp</span>
+            </a>
+            <div class="social-links mt-4">
+              <!-- REPLACE: add real Instagram URL -->
+              <a href="#" target="_blank" rel="noopener" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+              <!-- REPLACE: add real Facebook URL -->
+              <a href="#" target="_blank" rel="noopener" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="col-lg-8 reveal delay-1">
+          <div class="contact-form-wrap">
+
+            <!-- Success message -->
+            <div id="form-success" class="form-feedback form-feedback--success" hidden>
+              <i class="fas fa-check-circle"></i>
+              <span data-sr="Hvala! Vaša poruka je poslata. Javiću vam se uskoro." data-en="Thank you! Your message was sent. I'll get back to you shortly.">
+                Hvala! Vaša poruka je poslata. Javiću vam se uskoro.
+              </span>
+            </div>
+
+            <!-- Error message -->
+            <div id="form-error" class="form-feedback form-feedback--error" hidden>
+              <i class="fas fa-exclamation-circle"></i>
+              <span data-sr="Greška pri slanju. Pokušajte ponovo ili kontaktirajte putem WhatsApp-a." data-en="Something went wrong. Please try again or contact via WhatsApp.">
+                Greška pri slanju. Pokušajte ponovo ili kontaktirajte putem WhatsApp-a.
+              </span>
+            </div>
+
+            <form id="contact-form" novalidate>
+
+              <div class="row g-3">
+                <div class="col-sm-6">
+                  <div class="form-group">
+                    <label class="form-label" for="cf-name" data-sr="Ime i prezime" data-en="Full Name">Ime i prezime</label>
+                    <input
+                      type="text"
+                      id="cf-name"
+                      name="name"
+                      class="form-control cf-input"
+                      data-sr-placeholder="Vaše ime"
+                      data-en-placeholder="Your name"
+                      placeholder="Vaše ime"
+                      required
+                    />
+                    <div class="cf-field-error" id="err-name"></div>
+                  </div>
+                </div>
+                <div class="col-sm-6">
+                  <div class="form-group">
+                    <label class="form-label" for="cf-email">Email</label>
+                    <input
+                      type="email"
+                      id="cf-email"
+                      name="email"
+                      class="form-control cf-input"
+                      data-sr-placeholder="vasa@email.com"
+                      data-en-placeholder="your@email.com"
+                      placeholder="vasa@email.com"
+                      required
+                    />
+                    <div class="cf-field-error" id="err-email"></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="row g-3 mt-0">
+                <div class="col-sm-6">
+                  <div class="form-group">
+                    <label class="form-label" for="cf-phone" data-sr="Telefon (opciono)" data-en="Phone (optional)">Telefon (opciono)</label>
+                    <input
+                      type="tel"
+                      id="cf-phone"
+                      name="phone"
+                      class="form-control cf-input"
+                      data-sr-placeholder="+381 6X XXX XXXX"
+                      data-en-placeholder="+381 6X XXX XXXX"
+                      placeholder="+381 6X XXX XXXX"
+                    />
+                  </div>
+                </div>
+                <div class="col-sm-6">
+                  <div class="form-group">
+                    <label class="form-label" for="cf-service" data-sr="Vrsta treninga" data-en="Training Type">Vrsta treninga</label>
+                    <select id="cf-service" name="service" class="form-control cf-input cf-select">
+                      <option value="" data-sr="Izaberite..." data-en="Select...">Izaberite...</option>
+                      <option value="individual" data-sr="Individualni trening" data-en="Individual Training">Individualni trening</option>
+                      <option value="group" data-sr="Grupni trening" data-en="Group Training">Grupni trening</option>
+                      <option value="camp" data-sr="Intenzivni kamp" data-en="Intensive Camp">Intenzivni kamp</option>
+                      <option value="other" data-sr="Ostalo / Pitanje" data-en="Other / Question">Ostalo / Pitanje</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-group mt-3">
+                <label class="form-label" for="cf-message" data-sr="Poruka" data-en="Message">Poruka</label>
+                <textarea
+                  id="cf-message"
+                  name="message"
+                  class="form-control cf-input cf-textarea"
+                  rows="5"
+                  data-sr-placeholder="Opišite vaš cilj, nivo igre, dostupnost..."
+                  data-en-placeholder="Describe your goal, current level, availability..."
+                  placeholder="Opišite vaš cilj, nivo igre, dostupnost..."
+                  required
+                ></textarea>
+                <div class="cf-field-error" id="err-message"></div>
+              </div>
+
+              <div class="mt-4 d-flex align-items-center gap-3 flex-wrap">
+                <button type="submit" class="btn btn-primary-custom btn-submit" id="cf-submit">
+                  <span class="btn-submit-text">
+                    <i class="fas fa-paper-plane me-2"></i>
+                    <span data-sr="Pošalji poruku" data-en="Send Message">Pošalji poruku</span>
+                  </span>
+                  <span class="btn-submit-loading" hidden>
+                    <span class="cf-spinner"></span>
+                    <span data-sr="Slanje..." data-en="Sending...">Slanje...</span>
+                  </span>
+                </button>
+                <p class="cf-privacy" data-sr="Vaši podaci su bezbedni i neće biti deljeni." data-en="Your data is safe and will never be shared.">
+                  Vaši podaci su bezbedni i neće biti deljeni.
+                </p>
+              </div>
+
+            </form>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Row 2: Map full width -->
+      <div class="row mt-5 reveal">
+        <div class="col-12">
+          <div class="map-wrap map-wrap--full">
+            <!-- REPLACE: update Google Maps embed URL if needed – centered on Kruševac -->
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d46437.46953738!2d21.2783!3d43.5800!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4757099f38e3bc83%3A0x8c1a2af7db11f4f5!2sKru%C5%A1evac!5e0!3m2!1ssr!2srs!4v1700000000000!5m2!1ssr!2srs"
+              width="100%" height="360" style="border:0;" allowfullscreen="" loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade" title="Kruševac, Srbija"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================
+       FOOTER
+  ==================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top row g-4">
+
+        <div class="col-lg-4">
+          <div class="d-flex align-items-center gap-2 mb-3">
+            <div class="logo-circle logo-circle--small">
+              <img src="img/logo.jpg" alt="Boris Ognjanovic" class="logo-img" />
+            </div>
+            <span class="footer-brand-name">Boris Ognjanovic</span>
+          </div>
+          <p class="footer-tagline" data-sr="Profesionalni teniski trener iz Kruševca, Srbija." data-en="Professional tennis coach from Kruševac, Serbia.">
+            Profesionalni teniski trener iz Kruševca, Srbija.
+          </p>
+          <div class="social-links mt-3">
+            <a href="#" target="_blank" rel="noopener" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" target="_blank" rel="noopener" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://wa.me/38165272878" target="_blank" rel="noopener" class="social-link" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-4">
+          <h5 class="footer-heading" data-sr="Brze veze" data-en="Quick Links">Brze veze</h5>
+          <ul class="footer-links">
+            <li><a href="#home"     data-sr="Početna"  data-en="Home">Početna</a></li>
+            <li><a href="#about"    data-sr="O meni"   data-en="About">O meni</a></li>
+            <li><a href="#services" data-sr="Usluge"   data-en="Services">Usluge</a></li>
+            <li><a href="#gallery"  data-sr="Galerija" data-en="Gallery">Galerija</a></li>
+            <li><a href="#contact"  data-sr="Kontakt"  data-en="Contact">Kontakt</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-4">
+          <h5 class="footer-heading" data-sr="Kontakt info" data-en="Contact Info">Kontakt info</h5>
+          <ul class="footer-contact-list">
+            <li><i class="fas fa-phone"></i><a href="tel:+38165272878">+381 65 272 8788</a></li>
+            <li><i class="fas fa-location-dot"></i><span>Kruševac, Srbija</span></li>
+            <li><i class="fab fa-whatsapp"></i><a href="https://wa.me/38165272878" target="_blank" rel="noopener">WhatsApp</a></li>
+          </ul>
+        </div>
+
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Boris Ognjanovic Tennis Coach &mdash; <span data-sr="Sva prava zadržana." data-en="All rights reserved.">Sva prava zadržana.</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button id="backToTop" class="btn-back-top" aria-label="Nazad na vrh">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- GLightbox -->
+  <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+  <!-- Custom JS -->
+  <script src="js/main.js"></script>
+</body>
+</html>
