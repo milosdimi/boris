@@ -913,6 +913,16 @@ a.contact-value:hover { color: var(--green); }
   font-size: 0.85rem;
   margin: 0;
 }
+.footer-legal-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  font-size: 0.8rem;
+}
+.footer-legal-links a { color: var(--text-muted); transition: color var(--transition); }
+.footer-legal-links a:hover { color: var(--green); }
+.footer-sep { color: rgba(255,255,255,0.2); }
 
 /* ── Logo Image ─────────────────────────────────────────── */
 .logo-img {

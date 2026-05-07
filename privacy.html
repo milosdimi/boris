@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Politika privatnosti – Boris Ognjanovic Tennis Coach</title>
+  <meta name="robots" content="noindex, follow" />
+  <!-- Favicons -->
+  <link rel="icon" type="image/png" href="/img/favicon/favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="/img/favicon/favicon.svg" />
+  <link rel="shortcut icon" href="/img/favicon/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/img/favicon/apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Boris" />
+  <!-- Bootstrap 5.3 -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Open+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .legal-hero {
+      padding: 8rem 0 4rem;
+      background: linear-gradient(160deg, #0d1f0d 0%, #111 60%, #0a0a0a 100%);
+      border-bottom: 1px solid rgba(76,175,80,0.15);
+    }
+    .legal-body { padding: 4rem 0 6rem; background: var(--dark); }
+    .legal-card {
+      background: var(--dark2);
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: var(--radius);
+      padding: 2.5rem;
+      margin-bottom: 2rem;
+    }
+    .legal-card h2 {
+      font-size: 1rem;
+      color: var(--green);
+      letter-spacing: 0.15em;
+      margin-bottom: 1.25rem;
+      border-bottom: 1px solid rgba(76,175,80,0.2);
+      padding-bottom: 0.75rem;
+    }
+    .legal-card h3 {
+      font-size: 0.85rem;
+      color: rgba(255,255,255,0.9);
+      letter-spacing: 0.1em;
+      margin: 1.25rem 0 0.6rem;
+    }
+    .legal-card p,
+    .legal-card address,
+    .legal-card li {
+      color: rgba(255,255,255,0.72);
+      font-size: 0.95rem;
+      line-height: 1.8;
+      font-style: normal;
+    }
+    .legal-card a { color: var(--green); }
+    .legal-card a:hover { color: var(--green-light); }
+    .legal-card ul { padding-left: 1.2rem; }
+    .legal-card ul li { margin-bottom: 0.4rem; }
+    .data-table { width: 100%; border-collapse: collapse; margin-top: 0.75rem; }
+    .data-table th {
+      background: rgba(76,175,80,0.1);
+      color: var(--green);
+      font-family: var(--font-head);
+      font-size: 0.75rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 0.6rem 0.9rem;
+      text-align: left;
+      border-bottom: 1px solid rgba(76,175,80,0.2);
+    }
+    .data-table td {
+      padding: 0.6rem 0.9rem;
+      color: rgba(255,255,255,0.7);
+      font-size: 0.88rem;
+      border-bottom: 1px solid rgba(255,255,255,0.05);
+      vertical-align: top;
+    }
+    .lang-tabs { display: flex; gap: 0.5rem; margin-bottom: 2.5rem; }
+    .lang-tab {
+      background: var(--dark3);
+      border: 1px solid rgba(255,255,255,0.1);
+      color: var(--text-muted);
+      font-family: var(--font-head);
+      font-size: 0.8rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 0.45rem 1rem;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: all var(--transition);
+    }
+    .lang-tab.active, .lang-tab:hover { background: var(--green); color: #000; border-color: var(--green); }
+    .lang-block { display: none; }
+    .lang-block.active { display: block; }
+    .updated-date { color: var(--text-muted); font-size: 0.82rem; margin-top: 0.5rem; }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav id="mainNav" class="navbar navbar-expand-lg fixed-top scrolled">
+    <div class="container-fluid px-4">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <div class="logo-circle">
+          <img src="img/logo.jpg" alt="Boris Ognjanovic" class="logo-img" />
+        </div>
+        <span class="logo-text d-none d-sm-inline">Boris Ognjanovic</span>
+      </a>
+      <a href="index.html" class="btn btn-outline-custom btn-sm ms-auto">
+        <i class="fas fa-arrow-left me-2"></i> Nazad / Back
+      </a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <div class="legal-hero">
+    <div class="container">
+      <span class="section-tag">Legal</span>
+      <h1 class="section-title mt-2">Politika privatnosti</h1>
+      <p class="section-subtitle" style="margin:0;">
+        Datenschutzerklärung &bull; Privacy Policy
+      </p>
+      <p class="updated-date mt-3"><i class="fas fa-clock me-1"></i> Poslednje ažuriranje / Last updated: Mai 2025</p>
+    </div>
+  </div>
+
+  <!-- CONTENT -->
+  <div class="legal-body">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+
+          <div class="lang-tabs">
+            <button class="lang-tab active" onclick="switchLegalLang('sr')">Srpski</button>
+            <button class="lang-tab" onclick="switchLegalLang('de')">Deutsch</button>
+            <button class="lang-tab" onclick="switchLegalLang('en')">English</button>
+          </div>
+
+          <!-- ── SRPSKI ──────────────────────────────── -->
+          <div class="lang-block active" id="block-sr">
+
+            <div class="legal-card">
+              <h2>1. Rukovalac podacima</h2>
+              <address>
+                <strong>Boris Ognjanović</strong><br />
+                Jovana Dučića bb, 37000 Kruševac, Republika Srbija<br />
+                Tel: <a href="tel:+381652728788">+381 65 2728788</a><br />
+                <!-- REPLACE: add email when domain is ready -->
+                Email: uskoro dostupno
+              </address>
+            </div>
+
+            <div class="legal-card">
+              <h2>2. Koje podatke prikupljamo</h2>
+              <p>Prikupljamo samo podatke koje nam Vi dobrovoljno dostavite putem kontaktnog formulara:</p>
+              <table class="data-table">
+                <thead>
+                  <tr><th>Podatak</th><th>Svrha</th><th>Osnov obrade</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>Ime i prezime</td><td>Identifikacija pošiljaoca upita</td><td>Saglasnost (čl. 12 ZZPL)</td></tr>
+                  <tr><td>Email adresa</td><td>Odgovor na upit</td><td>Saglasnost (čl. 12 ZZPL)</td></tr>
+                  <tr><td>Broj telefona</td><td>Opcioni kontakt</td><td>Saglasnost (čl. 12 ZZPL)</td></tr>
+                  <tr><td>Poruka</td><td>Sadržaj upita</td><td>Saglasnost (čl. 12 ZZPL)</td></tr>
+                </tbody>
+              </table>
+              <p style="margin-top:1rem;">Ova veb stranica <strong>ne koristi kolačiće za praćenje</strong> i <strong>ne koristi analitiku</strong> (npr. Google Analytics).</p>
+            </div>
+
+            <div class="legal-card">
+              <h2>3. Treće strane – procesori podataka</h2>
+              <h3>Formspree (kontaktni formular)</h3>
+              <p>
+                Podaci iz kontaktnog formulara se prenose i obrađuju putem servisa <strong>Formspree, Inc.</strong> (SAD).<br />
+                Politika privatnosti: <a href="https://formspree.io/legal/privacy-policy" target="_blank" rel="noopener">formspree.io/legal/privacy-policy</a>
+              </p>
+              <h3>Google Maps (ugrađena mapa)</h3>
+              <p>
+                Sekcija kontakta sadrži ugrađenu Google Maps kartu. Kada posetite ovu stranicu, Google može evidentirati Vašu IP adresu.<br />
+                Google politika privatnosti: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>
+              </p>
+              <h3>Google Fonts</h3>
+              <p>
+                Veb stranica koristi Google Fonts za tipografiju. Fonti se učitavaju sa Google servera, što može evidentirati IP adresu.<br />
+                Više: <a href="https://developers.google.com/fonts/faq/privacy" target="_blank" rel="noopener">developers.google.com/fonts/faq/privacy</a>
+              </p>
+            </div>
+
+            <div class="legal-card">
+              <h2>4. Čuvanje podataka</h2>
+              <p>Podaci iz kontaktnog formulara čuvaju se samo onoliko dugo koliko je neophodno za odgovor na Vaš upit, a najduže <strong>12 meseci</strong>, nakon čega se brišu.</p>
+            </div>
+
+            <div class="legal-card">
+              <h2>5. Vaša prava</h2>
+              <p>U skladu sa Zakonom o zaštiti podataka o ličnosti (ZZPL) i GDPR-om (za posetioce iz EU), imate pravo na:</p>
+              <ul>
+                <li>Pristup Vašim ličnim podacima</li>
+                <li>Ispravku netačnih podataka</li>
+                <li>Brisanje podataka ("pravo na zaborav")</li>
+                <li>Ograničenje obrade</li>
+                <li>Prigovor na obradu</li>
+                <li>Prenosivost podataka</li>
+                <li>Povlačenje saglasnosti u bilo kom trenutku</li>
+              </ul>
+              <p>Za ostvarivanje prava kontaktirajte nas putem WhatsApp-a: <a href="https://wa.me/381652728788" target="_blank" rel="noopener">+381 65 2728788</a>.</p>
+            </div>
+
+            <div class="legal-card">
+              <h2>6. Bezbednost podataka</h2>
+              <p>Ova veb stranica koristi HTTPS enkripciju za sve komunikacije. Podaci se prenose putem Formspree-ove bezbedne infrastrukture.</p>
+            </div>
+
+          </div><!-- /sr -->
+
+          <!-- ── DEUTSCH ─────────────────────────────── -->
+          <div class="lang-block" id="block-de">
+
+            <div class="legal-card">
+              <h2>1. Verantwortlicher</h2>
+              <address>
+                <strong>Boris Ognjanović</strong><br />
+                Jovana Dučića bb, 37000 Kruševac, Republik Serbien<br />
+                Tel: <a href="tel:+381652728788">+381 65 2728788</a><br />
+                <!-- REPLACE: add email when domain is ready -->
+                E-Mail: demnächst verfügbar
+              </address>
+            </div>
+
+            <div class="legal-card">
+              <h2>2. Welche Daten wir erheben</h2>
+              <p>Wir erheben ausschließlich Daten, die Sie uns freiwillig über das Kontaktformular übermitteln:</p>
+              <table class="data-table">
+                <thead>
+                  <tr><th>Datum</th><th>Zweck</th><th>Rechtsgrundlage</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>Vor- und Nachname</td><td>Identifikation des Absenders</td><td>Einwilligung (Art. 6 Abs. 1 lit. a DSGVO)</td></tr>
+                  <tr><td>E-Mail-Adresse</td><td>Beantwortung der Anfrage</td><td>Einwilligung (Art. 6 Abs. 1 lit. a DSGVO)</td></tr>
+                  <tr><td>Telefonnummer</td><td>Optionaler Rückruf</td><td>Einwilligung (Art. 6 Abs. 1 lit. a DSGVO)</td></tr>
+                  <tr><td>Nachricht</td><td>Inhalt der Anfrage</td><td>Einwilligung (Art. 6 Abs. 1 lit. a DSGVO)</td></tr>
+                </tbody>
+              </table>
+              <p style="margin-top:1rem;">Diese Website verwendet <strong>keine Tracking-Cookies</strong> und <strong>kein Webanalyse-Tool</strong> (z.B. Google Analytics).</p>
+            </div>
+
+            <div class="legal-card">
+              <h2>3. Drittanbieter – Auftragsverarbeiter</h2>
+              <h3>Formspree (Kontaktformular)</h3>
+              <p>
+                Die über das Kontaktformular übermittelten Daten werden durch <strong>Formspree, Inc.</strong> (USA) verarbeitet.<br />
+                Datenschutzerklärung: <a href="https://formspree.io/legal/privacy-policy" target="_blank" rel="noopener">formspree.io/legal/privacy-policy</a>
+              </p>
+              <h3>Google Maps (eingebettete Karte)</h3>
+              <p>
+                Der Kontaktbereich enthält eine eingebettete Google-Maps-Karte. Beim Aufruf der Seite kann Google Ihre IP-Adresse erfassen.<br />
+                Google Datenschutz: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>
+              </p>
+              <h3>Google Fonts</h3>
+              <p>
+                Die Website nutzt Google Fonts. Diese werden von Google-Servern geladen, wobei Ihre IP-Adresse übertragen werden kann.<br />
+                Mehr: <a href="https://developers.google.com/fonts/faq/privacy" target="_blank" rel="noopener">developers.google.com/fonts/faq/privacy</a>
+              </p>
+            </div>
+
+            <div class="legal-card">
+              <h2>4. Speicherdauer</h2>
+              <p>Die über das Kontaktformular übermittelten Daten werden nur so lange gespeichert, wie es für die Beantwortung Ihrer Anfrage erforderlich ist, maximal jedoch <strong>12 Monate</strong>.</p>
+            </div>
+
+            <div class="legal-card">
+              <h2>5. Ihre Rechte (DSGVO)</h2>
+              <p>Gemäß DSGVO haben Sie das Recht auf:</p>
+              <ul>
+                <li>Auskunft über Ihre gespeicherten Daten (Art. 15)</li>
+                <li>Berichtigung unrichtiger Daten (Art. 16)</li>
+                <li>Löschung Ihrer Daten (Art. 17)</li>
+                <li>Einschränkung der Verarbeitung (Art. 18)</li>
+                <li>Datenübertragbarkeit (Art. 20)</li>
+                <li>Widerspruch gegen die Verarbeitung (Art. 21)</li>
+                <li>Widerruf Ihrer Einwilligung jederzeit</li>
+              </ul>
+              <p>Zur Ausübung Ihrer Rechte kontaktieren Sie uns per WhatsApp: <a href="https://wa.me/381652728788" target="_blank" rel="noopener">+381 65 2728788</a>.</p>
+            </div>
+
+            <div class="legal-card">
+              <h2>6. Datensicherheit</h2>
+              <p>Diese Website verwendet HTTPS-Verschlüsselung. Daten werden über die sichere Infrastruktur von Formspree übertragen.</p>
+            </div>
+
+          </div><!-- /de -->
+
+          <!-- ── ENGLISH ─────────────────────────────── -->
+          <div class="lang-block" id="block-en">
+
+            <div class="legal-card">
+              <h2>1. Data Controller</h2>
+              <address>
+                <strong>Boris Ognjanović</strong><br />
+                Jovana Dučića bb, 37000 Kruševac, Republic of Serbia<br />
+                Tel: <a href="tel:+381652728788">+381 65 2728788</a><br />
+                <!-- REPLACE: add email when domain is ready -->
+                Email: coming soon
+              </address>
+            </div>
+
+            <div class="legal-card">
+              <h2>2. Data We Collect</h2>
+              <p>We only collect data you voluntarily provide through the contact form:</p>
+              <table class="data-table">
+                <thead>
+                  <tr><th>Data</th><th>Purpose</th><th>Legal Basis</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>Full name</td><td>Identify the sender</td><td>Consent (Art. 6(1)(a) GDPR)</td></tr>
+                  <tr><td>Email address</td><td>Respond to enquiry</td><td>Consent (Art. 6(1)(a) GDPR)</td></tr>
+                  <tr><td>Phone number</td><td>Optional callback</td><td>Consent (Art. 6(1)(a) GDPR)</td></tr>
+                  <tr><td>Message</td><td>Content of enquiry</td><td>Consent (Art. 6(1)(a) GDPR)</td></tr>
+                </tbody>
+              </table>
+              <p style="margin-top:1rem;">This website uses <strong>no tracking cookies</strong> and <strong>no analytics tools</strong> (e.g. Google Analytics).</p>
+            </div>
+
+            <div class="legal-card">
+              <h2>3. Third Parties – Data Processors</h2>
+              <h3>Formspree (contact form)</h3>
+              <p>
+                Contact form data is processed by <strong>Formspree, Inc.</strong> (USA).<br />
+                Privacy policy: <a href="https://formspree.io/legal/privacy-policy" target="_blank" rel="noopener">formspree.io/legal/privacy-policy</a>
+              </p>
+              <h3>Google Maps (embedded map)</h3>
+              <p>
+                The contact section contains an embedded Google Maps widget. Google may log your IP address when the page is loaded.<br />
+                Google privacy policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>
+              </p>
+              <h3>Google Fonts</h3>
+              <p>
+                Fonts are loaded from Google servers, which may process your IP address.<br />
+                More: <a href="https://developers.google.com/fonts/faq/privacy" target="_blank" rel="noopener">developers.google.com/fonts/faq/privacy</a>
+              </p>
+            </div>
+
+            <div class="legal-card">
+              <h2>4. Retention Period</h2>
+              <p>Contact form data is retained only as long as necessary to respond to your enquiry, and for a maximum of <strong>12 months</strong>, after which it is deleted.</p>
+            </div>
+
+            <div class="legal-card">
+              <h2>5. Your Rights</h2>
+              <p>Under GDPR and Serbian data protection law (ZZPL), you have the right to:</p>
+              <ul>
+                <li>Access your personal data</li>
+                <li>Rectification of inaccurate data</li>
+                <li>Erasure ("right to be forgotten")</li>
+                <li>Restriction of processing</li>
+                <li>Data portability</li>
+                <li>Object to processing</li>
+                <li>Withdraw consent at any time</li>
+              </ul>
+              <p>To exercise your rights, contact us via WhatsApp: <a href="https://wa.me/381652728788" target="_blank" rel="noopener">+381 65 2728788</a>.</p>
+            </div>
+
+            <div class="legal-card">
+              <h2>6. Data Security</h2>
+              <p>This website uses HTTPS encryption for all communications. Data is transmitted via Formspree's secure infrastructure.</p>
+            </div>
+
+          </div><!-- /en -->
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none; padding-top:1.5rem;">
+        <p>&copy; 2025 Boris Ognjanovic Tennis Coach</p>
+        <div class="footer-legal-links mt-2">
+          <a href="impressum.html">Impressum</a>
+          <span class="footer-sep">&bull;</span>
+          <a href="privacy.html">Privatnost / Privacy</a>
+          <span class="footer-sep">&bull;</span>
+          <a href="index.html"><i class="fas fa-arrow-left me-1"></i>Nazad na sajt</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    function switchLegalLang(lang) {
+      document.querySelectorAll('.lang-block').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('.lang-tab').forEach(t => t.classList.remove('active'));
+      document.getElementById('block-' + lang).classList.add('active');
+      event.target.classList.add('active');
+    }
+    document.getElementById('mainNav').classList.add('scrolled');
+  </script>
+</body>
+</html>

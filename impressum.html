@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Impressum – Boris Ognjanovic Tennis Coach</title>
+  <meta name="robots" content="noindex, follow" />
+  <!-- Favicons -->
+  <link rel="icon" type="image/png" href="/img/favicon/favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="/img/favicon/favicon.svg" />
+  <link rel="shortcut icon" href="/img/favicon/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/img/favicon/apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Boris" />
+  <!-- Bootstrap 5.3 -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Open+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .legal-hero {
+      padding: 8rem 0 4rem;
+      background: linear-gradient(160deg, #0d1f0d 0%, #111 60%, #0a0a0a 100%);
+      border-bottom: 1px solid rgba(76,175,80,0.15);
+    }
+    .legal-body {
+      padding: 4rem 0 6rem;
+      background: var(--dark);
+    }
+    .legal-card {
+      background: var(--dark2);
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: var(--radius);
+      padding: 2.5rem;
+      margin-bottom: 2rem;
+    }
+    .legal-card h2 {
+      font-size: 1rem;
+      color: var(--green);
+      letter-spacing: 0.15em;
+      margin-bottom: 1.25rem;
+      border-bottom: 1px solid rgba(76,175,80,0.2);
+      padding-bottom: 0.75rem;
+    }
+    .legal-card p,
+    .legal-card address,
+    .legal-card li {
+      color: rgba(255,255,255,0.72);
+      font-size: 0.95rem;
+      line-height: 1.8;
+      font-style: normal;
+    }
+    .legal-card a { color: var(--green); }
+    .legal-card a:hover { color: var(--green-light); }
+    .legal-card ul { padding-left: 1.2rem; }
+    .legal-card ul li { margin-bottom: 0.4rem; }
+    .lang-tabs { display: flex; gap: 0.5rem; margin-bottom: 2.5rem; }
+    .lang-tab {
+      background: var(--dark3);
+      border: 1px solid rgba(255,255,255,0.1);
+      color: var(--text-muted);
+      font-family: var(--font-head);
+      font-size: 0.8rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 0.45rem 1rem;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: all var(--transition);
+    }
+    .lang-tab.active,
+    .lang-tab:hover { background: var(--green); color: #000; border-color: var(--green); }
+    .lang-block { display: none; }
+    .lang-block.active { display: block; }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav id="mainNav" class="navbar navbar-expand-lg fixed-top scrolled">
+    <div class="container-fluid px-4">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <div class="logo-circle">
+          <img src="img/logo.jpg" alt="Boris Ognjanovic" class="logo-img" />
+        </div>
+        <span class="logo-text d-none d-sm-inline">Boris Ognjanovic</span>
+      </a>
+      <a href="index.html" class="btn btn-outline-custom btn-sm ms-auto">
+        <i class="fas fa-arrow-left me-2"></i> Nazad / Back
+      </a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <div class="legal-hero">
+    <div class="container">
+      <span class="section-tag">Legal</span>
+      <h1 class="section-title mt-2">Impressum</h1>
+      <p class="section-subtitle" style="margin:0;">
+        Angaben gemäß gesetzlicher Informationspflicht &bull; Zakonski podaci o pružaocu usluga
+      </p>
+    </div>
+  </div>
+
+  <!-- CONTENT -->
+  <div class="legal-body">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+
+          <!-- Language tabs -->
+          <div class="lang-tabs">
+            <button class="lang-tab active" onclick="switchLegalLang('sr')">Srpski</button>
+            <button class="lang-tab" onclick="switchLegalLang('de')">Deutsch</button>
+            <button class="lang-tab" onclick="switchLegalLang('en')">English</button>
+          </div>
+
+          <!-- ── SRPSKI ─────────────────────────────── -->
+          <div class="lang-block active" id="block-sr">
+
+            <div class="legal-card">
+              <h2>Odgovorno lice / Pružalac usluga</h2>
+              <address>
+                <strong>Boris Ognjanović</strong><br />
+                Jovana Dučića bb<br />
+                37000 Kruševac<br />
+                Republika Srbija
+              </address>
+            </div>
+
+            <div class="legal-card">
+              <h2>Kontakt</h2>
+              <p>
+                <i class="fas fa-phone me-2" style="color:var(--green)"></i>
+                <a href="tel:+381652728788">+381 65 2728788</a><br />
+                <i class="fab fa-whatsapp me-2" style="color:var(--green)"></i>
+                <a href="https://wa.me/381652728788" target="_blank" rel="noopener">WhatsApp</a><br />
+                <!-- REPLACE: add email when domain is ready -->
+                <i class="fas fa-envelope me-2" style="color:var(--green)"></i>
+                Email: uskoro dostupno
+              </p>
+            </div>
+
+            <div class="legal-card">
+              <h2>Delatnost</h2>
+              <p>
+                Pružanje usluga teniskog treninga — individualni treninzi, grupni treninzi i intenzivni kampovi za juniore i odrasle.
+              </p>
+            </div>
+
+            <div class="legal-card">
+              <h2>Hosting</h2>
+              <p>
+                <!-- REPLACE: update with actual hosting provider when decided -->
+                Hostovanje: <em>[naziv hosting provajdera, adresa]</em><br />
+                Ova veb stranica se može hostovati kod: Namecheap Inc., Spaceship ili SkyHosting.
+              </p>
+            </div>
+
+            <div class="legal-card">
+              <h2>Odricanje od odgovornosti</h2>
+              <p>
+                Sadržaj ove veb stranice je kreiran sa najvećom pažnjom. Međutim, ne preuzimamo odgovornost za tačnost, potpunost i aktuelnost sadržaja. Kao pružalac usluga, odgovorni smo za sopstveni sadržaj na ovim stranicama u skladu sa važećim zakonima. Nismo obavezni da nadziremo prenete ili uskladištene informacije trećih strana niti da tražimo okolnosti koje ukazuju na nezakonitu aktivnost.
+              </p>
+            </div>
+
+          </div><!-- /sr -->
+
+          <!-- ── DEUTSCH ─────────────────────────────── -->
+          <div class="lang-block" id="block-de">
+
+            <div class="legal-card">
+              <h2>Angaben gemäß § 5 TMG / Verantwortlicher</h2>
+              <address>
+                <strong>Boris Ognjanović</strong><br />
+                Jovana Dučića bb<br />
+                37000 Kruševac<br />
+                Republik Serbien
+              </address>
+            </div>
+
+            <div class="legal-card">
+              <h2>Kontakt</h2>
+              <p>
+                <i class="fas fa-phone me-2" style="color:var(--green)"></i>
+                <a href="tel:+381652728788">+381 65 2728788</a><br />
+                <i class="fab fa-whatsapp me-2" style="color:var(--green)"></i>
+                <a href="https://wa.me/381652728788" target="_blank" rel="noopener">WhatsApp</a><br />
+                <!-- REPLACE: add email when domain is ready -->
+                <i class="fas fa-envelope me-2" style="color:var(--green)"></i>
+                E-Mail: demnächst verfügbar
+              </p>
+            </div>
+
+            <div class="legal-card">
+              <h2>Tätigkeitsbereich</h2>
+              <p>
+                Erbringung von Tenniscoaching-Dienstleistungen — Einzeltraining, Gruppentraining und Intensivkurse für Junioren und Erwachsene.
+              </p>
+            </div>
+
+            <div class="legal-card">
+              <h2>Hosting</h2>
+              <p>
+                <!-- REPLACE: update with actual hosting provider when decided -->
+                Hosting-Dienstleister: <em>[Name und Adresse des Hosting-Anbieters]</em>
+              </p>
+            </div>
+
+            <div class="legal-card">
+              <h2>Haftung für Inhalte</h2>
+              <p>
+                Die Inhalte unserer Seiten wurden mit größter Sorgfalt erstellt. Für die Richtigkeit, Vollständigkeit und Aktualität der Inhalte können wir jedoch keine Gewähr übernehmen. Als Diensteanbieter sind wir gemäß § 7 Abs.1 TMG für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Zur Überwachung übermittelter oder gespeicherter fremder Informationen sind wir nicht verpflichtet.
+              </p>
+            </div>
+
+            <div class="legal-card">
+              <h2>EU-Streitschlichtung</h2>
+              <p>
+                Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung (OS) bereit:
+                <a href="https://ec.europa.eu/consumers/odr" target="_blank" rel="noopener">
+                  https://ec.europa.eu/consumers/odr
+                </a>.<br />
+                Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.
+              </p>
+            </div>
+
+          </div><!-- /de -->
+
+          <!-- ── ENGLISH ─────────────────────────────── -->
+          <div class="lang-block" id="block-en">
+
+            <div class="legal-card">
+              <h2>Service Provider / Responsible Person</h2>
+              <address>
+                <strong>Boris Ognjanović</strong><br />
+                Jovana Dučića bb<br />
+                37000 Kruševac<br />
+                Republic of Serbia
+              </address>
+            </div>
+
+            <div class="legal-card">
+              <h2>Contact</h2>
+              <p>
+                <i class="fas fa-phone me-2" style="color:var(--green)"></i>
+                <a href="tel:+381652728788">+381 65 2728788</a><br />
+                <i class="fab fa-whatsapp me-2" style="color:var(--green)"></i>
+                <a href="https://wa.me/381652728788" target="_blank" rel="noopener">WhatsApp</a><br />
+                <!-- REPLACE: add email when domain is ready -->
+                <i class="fas fa-envelope me-2" style="color:var(--green)"></i>
+                Email: coming soon
+              </p>
+            </div>
+
+            <div class="legal-card">
+              <h2>Business Activity</h2>
+              <p>
+                Provision of tennis coaching services — individual training, group training, and intensive camps for juniors and adults.
+              </p>
+            </div>
+
+            <div class="legal-card">
+              <h2>Hosting</h2>
+              <p>
+                <!-- REPLACE: update with actual hosting provider when decided -->
+                Hosted by: <em>[hosting provider name and address]</em>
+              </p>
+            </div>
+
+            <div class="legal-card">
+              <h2>Disclaimer</h2>
+              <p>
+                The content of this website has been created with the utmost care. However, we cannot guarantee the accuracy, completeness, or timeliness of the content. As a service provider, we are responsible for our own content on these pages in accordance with applicable law.
+              </p>
+            </div>
+
+          </div><!-- /en -->
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none; padding-top:1.5rem;">
+        <p>&copy; 2025 Boris Ognjanovic Tennis Coach</p>
+        <div class="footer-legal-links mt-2">
+          <a href="impressum.html">Impressum</a>
+          <span class="footer-sep">&bull;</span>
+          <a href="privacy.html">Privatnost / Privacy</a>
+          <span class="footer-sep">&bull;</span>
+          <a href="index.html"><i class="fas fa-arrow-left me-1"></i>Nazad na sajt</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    function switchLegalLang(lang) {
+      document.querySelectorAll('.lang-block').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('.lang-tab').forEach(t => t.classList.remove('active'));
+      document.getElementById('block-' + lang).classList.add('active');
+      event.target.classList.add('active');
+    }
+    // Keep navbar always solid on these static pages
+    document.getElementById('mainNav').classList.add('scrolled');
+  </script>
+</body>
+</html>

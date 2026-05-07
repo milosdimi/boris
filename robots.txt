@@ -1,0 +1,8 @@
+# REPLACE: update domain once decided
+# https://boristenis.rs/robots.txt
+
+User-agent: *
+Allow: /
+Disallow: /img/favicon/
+
+Sitemap: https://boristenis.rs/sitemap.xml
