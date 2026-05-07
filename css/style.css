@@ -3,6 +3,31 @@
    Dark theme | Bootstrap 5.3 | Oswald + Open Sans
 ============================================================ */
 
+/* ── Local Fonts ────────────────────────────────────────── */
+@font-face {
+  font-family: 'BebasNeue';
+  src: url('../fonts/BebasNeue-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'PermanentMarker';
+  src: url('../fonts/PermanentMarker-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'OpenSans';
+  src: url('../fonts/OpenSans-VariableFont_wdth,wght.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
 /* ── Variables ─────────────────────────────────────────── */
 :root {
   --green:       #4CAF50;
@@ -15,8 +40,9 @@
   --dark4:       #2a2a2a;
   --text:        #e0e0e0;
   --text-muted:  #888888;
-  --font-head:   'Oswald', sans-serif;
-  --font-body:   'Open Sans', sans-serif;
+  --font-head:   'BebasNeue', 'Oswald', sans-serif;
+  --font-body:   'OpenSans', 'Open Sans', sans-serif;
+  --font-marker: 'PermanentMarker', cursive;
   --transition:  0.35s cubic-bezier(0.4, 0, 0.2, 1);
   --radius:      12px;
   --shadow:      0 8px 40px rgba(0,0,0,0.6);
@@ -384,12 +410,15 @@ section { padding: 6rem 0; }
 }
 
 .hero-headline {
-  font-size: clamp(2.4rem, 7vw, 5.5rem);
+  font-family: var(--font-marker);
+  font-size: clamp(2.2rem, 6.5vw, 5rem);
+  font-weight: 400;
   color: #fff;
-  text-shadow: 0 4px 30px rgba(0,0,0,0.5);
+  text-shadow: 0 4px 30px rgba(0,0,0,0.5), 0 0 60px rgba(76,175,80,0.15);
   margin-bottom: 1.25rem;
   min-height: 1.3em;
-  letter-spacing: 0.02em;
+  letter-spacing: 0.01em;
+  text-transform: none;
 }
 
 .typewriter-cursor {
